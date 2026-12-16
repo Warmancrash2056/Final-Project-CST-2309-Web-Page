@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MegasMan Fitness</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+    <link rel="icon" href="Images/Logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Black+Ops+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <img class="logo" src="Images/Logo.png" alt="MegasMan Fitness Logo">
+        <h1>Welcome to MegasMan Fitness</h1>
+    </header>
+      <nav class="navbar">
+            <ul>
+                <li><a class="nav-link" href="index.html">About Us</a></li>
+                <li><a class="nav-link" href="membership.html">Memberships</a></li>
+                <li><a class="nav-link" href="food_beverages.html">Food & Beverages</a></li>
+            </ul>
+    </nav>
+    <div id="member-container">
+        <form id="membership-form" method="post">
+            <h2>Membership Form</h2>
+            <label for="name">Name:</label>
+            <input class='form-name' type="text" id="name" name="name" required><br><br>
+            <label for="email">Email:</label>
+            <input class='form-email' type="email" id="email" name="email" required><br><br>
+            <label for="age">Age:</label>
+            <input class='form-age' type="number" id="age" name="age" required><br><br>
+            <label for="membership">Membership Type:</label>
+            <select class='form-membership-types' id="membership" name="membership" required>
+                <option value="">Select a membership type</option>
+                <option value="Basic" selected>Basic</option>
+                <option value="Premium">Premium</option>
+                <option value="Student">Student</option>
+                <option value="Family">Family</option>
+            </select><br><br>
+            <label for="personal-trainer">Personal Trainer:</label>
+            <select class='form-personal-trainer' id="personal-trainer" name="personal-trainer" required>
+                <option value="">Select a personal trainer</option>
+                <option value="Trainer 1">Edgar Thomas</option>
+                <option value="Trainer 2">Dwayne Johnson</option>
+                <option value="Trainer 3">Kobe Bryant</option>
+            </select><br>
+
+            <h3>Checking Account Information</h3>
+            <label for="Account-Number">Account Number:</label>
+            <input type="text" id="Account-Number" name="Account-Number" required><br><br>
+            <label for="Routing-Number">Routing Number:</label>
+            <input type="text" id="Routing-Number" name="Routing-Number" required><br><br>
+            <input type="submit" value="Submit">
+        </form>
+        <table>
+            <caption>Membership Benefits</caption>
+            <caption>Members are alloted time slots each month to use the facilities.</caption>
+            <thead>
+                <tr>
+                    <th>Benefit</th>
+                    <th data-membership="Basic">Basic</th>
+                    <th data-membership="Premium">Premium</th>
+                    <th data-membership="Student">Student</th>
+                    <th data-membership="Family">Family</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Monthly Fee</td>
+                    <td data-membership="Basic">$15</td>
+                    <td data-membership="Premium">$50</td>
+                    <td data-membership="Student">$10</td>
+                    <td data-membership="Family">$100</td>
+                </tr>
+                <tr>
+                    <td>Max Gym Time</td>
+                    <td data-membership="Basic">2 Hours</td>
+                    <td data-membership="Premium">4 Hours</td>
+                    <td data-membership="Student">1 Hour</td>
+                    <td data-membership="Family">Unlimited</td>
+                </tr>
+
+                <tr>
+                    <td>PersoanL Trainer Acesss</td>
+                    <td data-membership="Basic">&#10006;</td>
+                    <td data-membership="Premium">&#10003;</td>
+                    <td data-membership="Student">&#10006;</td>
+                    <td data-membership="Family">&#10003;</td>
+                </tr>
+                <tr>
+                    <td>Discount on Food & Beverages</td>
+                    <td data-membership="Basic">~</td>
+                    <td data-membership="Premium">%10</td>
+                    <td data-membership="Student">~</td>
+                    <td data-membership="Family">%25</td>
+                </tr>
+                <tr>
+                    <td>Montly Perks & Benefits</td>
+                    <td data-membership="Basic">&#10006;</td>
+                    <td data-membership="Premium">&#10004;</td>
+                    <td data-membership="Student">&#10006;</td>
+                    <td data-membership="Family">&#10004;</td>
+                </tr>
+                <tr>
+                    <td>Can Acess Premium Equipment</td>
+                    <td data-membership="Basic">&#10006;</td>
+                    <td data-membership="Premium">&#10003;</td>
+                    <td data-membership="Student">&#10006;</td>
+                    <td data-membership="Family">&#10003;</td>
+                </tr>
+            </tbody>
+        </table>
+        <aside class="fitness-goals">
+            <h2><label for="fitness-goals">Fitness Goals</label></h2>
+            <textarea id="fitness-goals" name="fitness-goals" form="membership-form"
+                      rows="5" maxlength="1000" aria-describedby="fitness-goals-limit"></textarea>
+            <p id="fitness-goals-limit">Up to 1,000 characters.</p>
+        </aside>
+    </div>
+</body>
