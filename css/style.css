@@ -1,0 +1,207 @@
+body{
+    margin: 0;
+    background-color: black;
+    font-family: "Black Ops One", sans-serif;
+}
+
+p, h1, h2, h3, h4, h5, h6{
+    color: white;
+}
+
+/* Section for the navigation bar */
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+}
+.navbar a{
+    text-decoration: none;
+    color: white;
+}
+
+/* Section for the aside element in the about us page */
+aside {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 20px;
+    align-items: stretch;
+    margin: 20px;
+}
+
+.aside-map {
+    grid-column: 1;
+    grid-row: 1;
+    width: 100%;
+    height: 450px;
+}
+
+.aside-image {
+    grid-column: 2;
+    grid-row: 1;
+    width: 100%;
+    height: 450px;
+    margin: 0;
+}
+
+.lift-image {
+    width: 100%;
+    height: 100%;
+}
+
+.about-us {
+    margin: 20px;
+}
+
+@media (max-width: 1024px) {
+    aside {
+        grid-template-columns: 1fr;
+    }
+
+    .aside-map {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .aside-image {
+        grid-column: 1;
+        grid-row: 2;
+    }
+}
+
+header{
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 10px;
+}
+.logo {
+    grid-column: 1;
+    grid-row: 1;
+    width: 150px;
+    height: 150px;
+    border-radius: 75%;
+    object-fit: cover;
+}
+.header h1 {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+}
+
+#member-container {
+    border: 1px solid #ccc;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+    margin: 20px;
+}
+
+#member-container > form {
+    grid-column: 1;
+    grid-row: span 2;
+    color: white;
+}
+
+#member-container > table {
+    grid-column: 2;
+    width: 100%;
+    color: white;
+}
+
+.fitness-goals {
+    display: block;
+    grid-column: 2;
+    margin: 0;
+}
+
+.fitness-goals textarea {
+    box-sizing: border-box;
+    width: 100%;
+    resize: vertical;
+}
+
+table th, thead, tbody, td {
+    border: 1px solid #ccc;
+    padding: 5px;
+}
+
+#member-container [data-membership].selected-membership {
+    background-color: yellow;
+    color: black;
+}
+
+.food-page {
+    margin: 20px;
+    color: white;
+}
+
+.menu-slideshow {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.menu-controls:not([hidden]) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.menu-controls button {
+    padding: 8px 14px;
+    font: inherit;
+}
+
+.menu-item {
+    margin: 0 0 12px;
+    border: 1px solid white;
+    padding: 12px;
+    text-align: center;
+}
+
+.menu-item img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.menu-item figcaption {
+    margin-top: 10px;
+}
+
+@media (max-width: 1024px) {
+    #member-container {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #member-container > form,
+    #member-container > table,
+    #member-container > .fitness-goals {
+        grid-column: 1;
+    }
+
+    #member-container > form {
+        grid-row: auto;
+    }
+
+    #member-container > table {
+        table-layout: fixed;
+        border-collapse: collapse;
+        overflow-wrap: anywhere;
+    }
+
+    #member-container th,
+    #member-container td {
+        padding: 4px;
+    }
+
+    #member-container input,
+    #member-container select {
+        box-sizing: border-box;
+        max-width: 100%;
+    }
+}
