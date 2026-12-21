@@ -8,7 +8,7 @@ p, h1, h2, h3, h4, h5, h6{
     color: white;
 }
 
-/* Section for the navigation bar */
+/* The list is the flex container. Centering it here positions the links as a group. */
 .navbar ul {
     display: flex;
     justify-content: center;
@@ -20,7 +20,8 @@ p, h1, h2, h3, h4, h5, h6{
     color: white;
 }
 
-/* Section for the aside element in the about us page */
+/* Two equal columns share the remaining space. A minimum of 0 lets each column
+   shrink even when its image or embedded map has a wider default size. */
 aside {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -29,6 +30,7 @@ aside {
     margin: 20px;
 }
 
+/* Explicit grid positions put the map first visually, even though the photo comes first in HTML. */
 .aside-map {
     grid-column: 1;
     grid-row: 1;
@@ -53,6 +55,7 @@ aside {
     margin: 20px;
 }
 
+/* At 1024 pixels or less, move both items into one column and put the photo in row 2. */
 @media (max-width: 1024px) {
     aside {
         grid-template-columns: 1fr;
@@ -74,6 +77,7 @@ header{
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     gap: 10px;
 }
+/* The square frame and rounded corners make a circle. Cover fills the frame by cropping the image. */
 .logo {
     grid-column: 1;
     grid-row: 1;
@@ -88,6 +92,7 @@ header{
     margin: 0;
 }
 
+/* The form occupies the left column. The table and goals box share the right column. */
 #member-container {
     border: 1px solid #ccc;
     display: grid;
@@ -97,6 +102,7 @@ header{
     margin: 20px;
 }
 
+/* The > selector targets a direct child. Spanning two rows keeps the form beside both items. */
 #member-container > form {
     grid-column: 1;
     grid-row: span 2;
@@ -115,6 +121,7 @@ header{
     margin: 0;
 }
 
+/* border-box includes padding and borders in the width so the field fits its column. */
 .fitness-goals textarea {
     box-sizing: border-box;
     width: 100%;
@@ -126,6 +133,7 @@ table th, thead, tbody, td {
     padding: 5px;
 }
 
+/* JavaScript adds selected-membership to matching cells. CSS supplies the highlight colors. */
 #member-container [data-membership].selected-membership {
     background-color: yellow;
     color: black;
@@ -141,6 +149,7 @@ table th, thead, tbody, td {
     margin: 0 auto;
 }
 
+/* Only apply flex layout after JavaScript removes hidden. The controls can wrap on narrow screens. */
 .menu-controls:not([hidden]) {
     display: flex;
     justify-content: center;
@@ -162,6 +171,7 @@ table th, thead, tbody, td {
     text-align: center;
 }
 
+/* Keep the same 16:9 frame for each dish so the controls stay in a predictable position. */
 .menu-item img {
     display: block;
     width: 100%;
@@ -173,6 +183,7 @@ table th, thead, tbody, td {
     margin-top: 10px;
 }
 
+/* Stack the membership sections and cancel the two-row span. Long labels can wrap inside the table. */
 @media (max-width: 1024px) {
     #member-container {
         grid-template-columns: minmax(0, 1fr);

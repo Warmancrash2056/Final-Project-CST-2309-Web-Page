@@ -23,15 +23,20 @@
                 <li><a class="nav-link" href="food_beverages.html">Food & Beverages</a></li>
             </ul>
     </nav>
+    <!-- CSS Grid arranges the form, benefits table and goals box inside this container. -->
     <div id="member-container">
+        <!-- The browser checks required fields and input types before the submit event.
+             The preview script cancels the POST. Use fictional values in class. -->
         <form id="membership-form" method="post">
             <h2>Membership Form</h2>
+            <!-- Matching for and id values let a click on the label focus its input. -->
             <label for="name">Name:</label>
             <input class='form-name' type="text" id="name" name="name" required><br><br>
             <label for="email">Email:</label>
             <input class='form-email' type="email" id="email" name="email" required><br><br>
             <label for="age">Age:</label>
             <input class='form-age' type="number" id="age" name="age" required><br><br>
+            <!-- Basic starts selected. Each plan value matches the data-membership text in one table column. -->
             <label for="membership">Membership Type:</label>
             <select class='form-membership-types' id="membership" name="membership" required>
                 <option value="">Select a membership type</option>
@@ -55,6 +60,8 @@
             <input type="text" id="Routing-Number" name="Routing-Number" required><br><br>
             <input type="submit" value="Submit">
         </form>
+        <!-- Try Premium. JavaScript finds every cell tagged Premium, including the header,
+             and adds the class that makes the whole column yellow. -->
         <table>
             <caption>Membership Benefits</caption>
             <caption>Members are alloted time slots each month to use the facilities.</caption>
@@ -113,6 +120,8 @@
                 </tr>
             </tbody>
         </table>
+        <!-- The textarea sits outside the form for layout. Its form attribute connects it
+             to membership-form, and aria-describedby points to the character limit. -->
         <aside class="fitness-goals">
             <h2><label for="fitness-goals">Fitness Goals</label></h2>
             <textarea id="fitness-goals" name="fitness-goals" form="membership-form"

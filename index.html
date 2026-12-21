@@ -2,8 +2,11 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <!-- Use the device width so the CSS layout can adapt to a phone screen. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MegasMan Fitness</title>
+    <!-- All three pages share these files. The browser resolves both paths from this page.
+         defer lets the HTML finish loading into the DOM before the script looks for elements. -->
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
     <link rel="icon" href="Logo.png" type="image/png">
@@ -16,6 +19,7 @@
         <img class="logo" src="Logo.png" alt="MegasMan Fitness Logo">
         <h1>Welcome to MegasMan Fitness</h1>
     </header>
+    <!-- The links handle page navigation. JavaScript uses the nav-link class for the hover effect. -->
     <nav class="navbar">
             <ul>
                 <li><a class="nav-link" href="index.html">About Us</a></li>
@@ -28,15 +32,19 @@
             <article>
                 <h3 style="text-align: center;">At MegasMan Fitness We Strive to Provide the Best Fitness Experience</h3>
             </article>
+            <!-- The photo comes first in the HTML. CSS Grid places the map on the left
+                 on wide screens and stacks the photo below it on smaller screens. -->
             <aside>
                 <figure class="aside-image">
                     <img class="lift-image" src="spartan lift.jpeg" alt="A man lifting a dumbbell alongside an illustration of a muscular warrior">
                 </figure>
+                 <!-- The iframe embeds Google Maps. Lazy loading lets the browser wait until the map is near the screen. -->
                  <iframe class="aside-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6050.588744071696!2d-73.99332492386073!3d40.68951403899159!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a4ef4d4249f%3A0x414be04b17ce9360!2sPlanet%20Fitness!5e0!3m2!1sen!2sus!4v1796265283080!5m2!1sen!2sus"
                          width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" 
                          referrerpolicy="strict-origin-when-cross-origin">
                  </iframe>
             </aside>
+            <!-- aria-labelledby uses the heading below as the accessible name of this section. -->
             <section class="about-us" aria-labelledby="about-us-heading">
                 <h2 id="about-us-heading">About Us</h2>
                 <p>MegasMan Fitness is a place to build strength and work toward your fitness goals. Whether you're new to the gym or already have a routine, explore our membership plans to find one that fits how you train.</p>

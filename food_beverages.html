@@ -16,6 +16,7 @@
         <img class="logo" src="Logo.png" alt="MegasMan Fitness Logo">
         <h1>Welcome to MegasMan Fitness</h1>
     </header>
+    <!-- aria-current marks the active page for people using assistive technology. -->
     <nav class="navbar">
             <ul>
                 <li><a class="nav-link" href="index.html">About Us</a></li>
@@ -26,8 +27,11 @@
 
     <main class="food-page">
         <h2>Food &amp; Beverages</h2>
+        <!-- Each figure keeps a photo and its caption together as one slide.
+             All dishes are visible until JavaScript selects the first slide. -->
         <section class="menu-slideshow" aria-label="Food and beverage slideshow">
             <figure class="menu-item">
+                <!-- The URL uses %20 for a space in the image filename. -->
                 <img src="onion%20and%20peperoni%20pizza.jpg" alt="Signature Onion Pepperoni Pizza">
                 <figcaption>Signature Onion Pepperoni Pizza 💫<br>$30<br>Farm Raised Beef & Onion Fried and marinated in our delightful sweet toato sauce.</figcaption>
             </figure>
@@ -51,6 +55,8 @@
                 <img src="signature%20lemonade.jpg" alt="Signature Lemonade">
                 <figcaption>Signature Housemade Lemonade 💫<br>$3<br>Farm raised lemons with no pesticides. natural flavors with a sweet cane to the mix.</figcaption>
             </figure>
+            <!-- JavaScript reveals these controls after setup. The buttons supply a direction
+                 of -1 or 1, and the empty span receives the current position, such as "2 of 6". -->
             <div class="menu-controls" hidden>
                 <button type="button" data-menu-step="-1">Previous</button>
                 <span class="menu-position"></span>
